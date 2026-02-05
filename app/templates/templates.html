@@ -1,0 +1,61 @@
+{% extends "base.html" %}
+
+{% block title %}Resume Templates - ResumeForge AI{% endblock %}
+
+{% block content %}
+<section class="templates-page">
+    <h1 class="section-title">Resume Templates</h1>
+    <p class="page-subtitle">Choose a professional template that fits your style and industry.</p>
+
+    <div class="templates-grid" id="templates-grid">
+        <div class="template-card">
+            <div class="template-preview professional-preview">
+                <div class="mock-header"></div>
+                <div class="mock-line long"></div>
+                <div class="mock-line medium"></div>
+                <div class="mock-section"></div>
+                <div class="mock-line long"></div>
+                <div class="mock-line short"></div>
+                <div class="mock-line medium"></div>
+            </div>
+            <div class="template-info">
+                <h3>Professional</h3>
+                <p>Clean, modern layout ideal for corporate roles</p>
+                <a href="/builder?template=professional" class="btn btn-primary">Use Template</a>
+            </div>
+        </div>
+        <div class="template-card">
+            <div class="template-preview creative-preview">
+                <div class="mock-header"></div>
+                <div class="mock-line long"></div>
+                <div class="mock-line medium"></div>
+                <div class="mock-section"></div>
+                <div class="mock-line long"></div>
+                <div class="mock-line short"></div>
+                <div class="mock-line medium"></div>
+            </div>
+            <div class="template-info">
+                <h3>Creative</h3>
+                <p>Bold design with color accents for creative fields</p>
+                <a href="/builder?template=creative" class="btn btn-primary">Use Template</a>
+            </div>
+        </div>
+        <div class="template-card">
+            <div class="template-preview minimal-preview">
+                <div class="mock-header"></div>
+                <div class="mock-line long"></div>
+                <div class="mock-line medium"></div>
+                <div class="mock-section"></div>
+                <div class="mock-line long"></div>
+                <div class="mock-line short"></div>
+                <div class="mock-line medium"></div>
+            </div>
+            <div class="template-info">
+                <h3>Minimal</h3>
+                <p>Simple and elegant with focus on content</p>
+                <a href="/builder?template=minimal" class="btn btn-primary">Use Template</a>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}
